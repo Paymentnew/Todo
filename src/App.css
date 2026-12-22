@@ -112,12 +112,12 @@ h1 {
 }
 
 .task-form input::placeholder {
-  color: #958f84;
+  color: #909a92;
 }
 
 .task-form input:focus-visible {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgb(184 89 65 / 15%);
+  box-shadow: 0 0 0 3px rgb(220 128 104 / 20%);
 }
 
 .add-button {
@@ -201,7 +201,7 @@ h1 {
 .filter-button[aria-pressed='true'] {
   background: var(--paper);
   color: var(--ink);
-  box-shadow: 0 1px 4px rgb(38 30 21 / 12%);
+  box-shadow: 0 1px 4px rgb(0 0 0 / 28%);
 }
 
 .task-list {
@@ -247,7 +247,7 @@ h1 {
   height: 20px;
   flex: 0 0 20px;
   place-items: center;
-  border: 1.5px solid #c9c2b7;
+  border: 1.5px solid #59645c;
   border-radius: 7px;
   background: var(--paper);
   transition: border-color 140ms ease, background 140ms ease;
@@ -274,7 +274,7 @@ h1 {
 }
 
 .task-checkbox:focus-visible + .custom-check {
-  outline: 3px solid rgb(184 89 65 / 30%);
+  outline: 3px solid rgb(220 128 104 / 40%);
   outline-offset: 2px;
 }
 
@@ -287,7 +287,7 @@ h1 {
 }
 
 .task-text.is-complete {
-  color: #938d83;
+  color: #89938b;
   text-decoration: line-through;
   text-decoration-thickness: 1px;
 }
@@ -301,7 +301,7 @@ h1 {
   border: 0;
   border-radius: 8px;
   background: transparent;
-  color: #928b81;
+  color: #9ba49d;
   font: inherit;
   font-size: 1.4rem;
   line-height: 1;
@@ -311,7 +311,7 @@ h1 {
 }
 
 .remove-button:hover {
-  background: #f8eae6;
+  background: #352821;
   color: var(--accent-dark);
   opacity: 1;
 }
@@ -366,17 +366,17 @@ h1 {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #72a27b;
+  background: #85b58d;
 }
 
 .storage-warning {
-  color: #9d3d2c;
+  color: #f08e7b;
   text-align: right;
 }
 
 .page-note {
   margin: 24px 0 0;
-  color: #8b857b;
+  color: #89938b;
   font-family: var(--display);
   font-size: 0.93rem;
   font-style: italic;
